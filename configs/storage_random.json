@@ -1,0 +1,9 @@
+{
+  "name": "storage_randomise",
+  "output_table": "extensionDataScheme_storage_randomise",
+  "strategies":{
+    "localJS": "randomise",
+    "sessionJS": "randomise"
+  }
+}
+

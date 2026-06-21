@@ -1,0 +1,10 @@
+{
+  "name": "browser_features_standardise",
+  "output_table": "extensionDataScheme_browser_features_standardise",
+  "strategies":{
+    "pluginsJS": "standardise",
+    "adBlock": "standardise",
+    "cookiesJS": "standardise",
+    "dntJS": "standardise"
+  }
+}

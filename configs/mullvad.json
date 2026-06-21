@@ -1,0 +1,27 @@
+{
+  "name": "mullvad",
+  "output_table": "extensionDataScheme_mullvad",
+  "strategies": {
+    "userAgentHttp": "standardise",
+    "acceptHttp": "standardise",
+    "encodingHttp": "standardise",
+    "languageHttp": "standardise",
+    "orderHttp": "standardise",
+    "pluginsJS": "zero",
+    "platformJS": "standardise",
+    "cookiesJS": "zero",
+    "dntJS": "standardise",
+    "timezoneJS": "standardise",
+    "resolutionJS": "standardise",
+    "localJS": "zero",
+    "sessionJS": "zero",
+    "canvasJS": "standardise",
+    "fontsFlash": "zero",
+    "resolutionFlash": "zero",
+    "languageFlash": "zero",
+    "platformFlash": "zero",
+    "adBlock": "standardise",
+    "vendorWebGLJS": "zero",
+    "rendererWebGLJS": "zero"
+  }
+}

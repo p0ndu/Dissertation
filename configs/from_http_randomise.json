@@ -1,0 +1,12 @@
+{
+  "name": "from_http_randomise",
+  "output_table": "extensionDataScheme_from_http_randomise",
+  "strategies": {
+    "userAgentHttp": "randomise",
+    "acceptHttp": "randomise",
+    "languageHttp": "randomise",
+    "encodingHttp": "randomise",
+    "orderHttp": "randomise",
+    "connectionHttp": "randomise"
+  }
+}

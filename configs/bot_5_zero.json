@@ -1,0 +1,12 @@
+{
+  "name": "bot_5_entropy_zero",
+  "output_table": "extensionDataScheme_bot_5_entropy_zero",
+  "strategies":{
+    "dntJS": "zero",
+    "sessionJS": "zero",
+    "cookiesJS": "zero",
+    "sessionJS": "zero",
+    "localJS": "zero"
+  }
+}
+

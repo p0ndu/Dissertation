@@ -1,0 +1,19 @@
+{
+  "name": "top_10_entropy_zero",
+  "output_table": "extensionDataScheme_top_10_entropy_zero",
+  "strategies":{
+    "userAgentHttp": "zero",
+    "pluginsJS": "zero",
+    "canvasJS": "zero",
+    "fontsFlash": "zero",
+    "resolutionJS": "zero",
+    "languageHttp": "zero",
+    "platformFlash": "zero",
+    "resolutionFlash": "zero",
+    "timezoneJS": "zero",
+    "orderHttp": "zero",
+    "rendererWebGLJS": "zero"
+  }
+}
+
+

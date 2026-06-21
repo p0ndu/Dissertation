@@ -1,0 +1,10 @@
+{
+  "name": "location_zero",
+  "output_table": "extensionDataScheme_location_zero",
+  "strategies":{
+    "timezoneJS": "zero",
+    "languageHttp": "zero",
+    "languageFlash": "zero"
+  }
+}
+

@@ -1,0 +1,23 @@
+
+{
+  "name": "firefox_rfp",
+  "output_table": "extensionDataScheme_firefox_rfp",
+  "strategies": {
+    "userAgentHttp": "standardise",
+    "acceptHttp": "standardise",
+    "languageHttp": "standardise",
+    "orderHttp": "standardise",
+    "pluginsJS": "zero",
+    "platformJS": "standardise",
+    "dntJS": "standardise",
+    "timezoneJS": "standardise",
+    "resolutionJS": "standardise",
+    "canvasJS": "randomise",
+    "fontsFlash": "zero",
+    "resolutionFlash": "zero",
+    "languageFlash": "zero",
+    "platformFlash": "zero",
+    "vendorWebGLJS": "standardise",
+    "rendererWebGLJS": "standardise"
+  }
+}

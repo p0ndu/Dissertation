@@ -1,0 +1,9 @@
+{
+  "name": "top_3_entropy_standardise",
+  "output_table": "extensionDataScheme_top_3_entropy_standardise",
+  "strategies":{
+    "userAgentHttp": "standardise",
+    "pluginsJS": "standardise",
+    "canvasJS": "standardise"
+  }
+}

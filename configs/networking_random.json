@@ -1,0 +1,10 @@
+{
+  "name": "networking_randomise",
+  "output_table": "networking_randomise",
+  "strategies":{
+    "acceptHttp": "randomise",
+    "encodingHttp": "randomise",
+    "orderHttp": "randomise",
+    "connectionHttp" : "randomise" 
+  }
+}

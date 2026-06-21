@@ -1,0 +1,18 @@
+{
+  "name": "from_JS_randomise",
+  "output_table": "extensionDataScheme_from_JS_randomise",
+  "strategies": {
+    "timezoneJS": "randomise",
+    "pluginsJS": "randomise",
+    "resolutionJS": "randomise",
+    "platformJS": "randomise",
+    "cookiesJS": "randomise",
+    "dntJS": "randomise",
+    "localJS": "randomise",
+    "sessionJS": "randomise",
+    "adBlock": "randomise",
+    "vendorWebGLJS": "randomise",
+    "rendererWebGLJS": "randomise",
+    "canvasJS": "randomise"
+  }
+}

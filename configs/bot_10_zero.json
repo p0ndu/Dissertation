@@ -1,0 +1,19 @@
+{
+  "name": "bot_10_entropy_zero",
+  "output_table": "extensionDataScheme_bot_10_entropy_zero",
+  "strategies":{
+    "platformJS": "zero",
+    "sessionJS": "zero",
+    "cookiesJS": "zero",
+    "sessionJS": "zero",
+    "localJS": "zero",
+    "adBlock": "zero",
+    "dntJS": "zero",
+    "acceptHttp": "zero",
+    "vendorWebGLJS": "zero",
+    "encodingHttp": "zero",
+    "languageFlash": "zero"
+  }
+}
+
+

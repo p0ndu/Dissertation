@@ -1,0 +1,13 @@
+{
+  "name": "top_5_entropy_randomise",
+  "output_table": "extensionDataScheme_top_5_entropy_randomise",
+  "strategies":{
+    "userAgentHttp": "randomise",
+    "pluginsJS": "randomise",
+    "canvasJS": "randomise",
+    "fontsFlash": "randomise",
+    "resolutionJS": "randomise"
+  }
+}
+
+

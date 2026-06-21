@@ -1,0 +1,12 @@
+{
+  "name": "from_http_standardise",
+  "output_table": "extensionDataScheme_from_http_standardise",
+  "strategies": {
+    "userAgentHttp": "standardise",
+    "acceptHttp": "standardise",
+    "languageHttp": "standardise",
+    "encodingHttp": "standardise",
+    "orderHttp": "standardise",
+    "connectionHttp": "standardise"
+  }
+}

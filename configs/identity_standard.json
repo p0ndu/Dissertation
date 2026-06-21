@@ -1,0 +1,10 @@
+{
+  "name": "identity_standardise",
+  "output_table": "extensionDataScheme_identity_standardise",
+  "strategies":{
+    "userAgentHttp": "standardise",
+    "platformJS": "standardise",
+    "platformFlash": "standardise"
+  }
+}
+

@@ -1,0 +1,9 @@
+{
+  "name": "location_randomise",
+  "output_table": "extensionDataScheme_location_randomise",
+  "strategies":{
+    "timezoneJS": "randomise",
+    "languageHttp": "randomise",
+    "languageFlash": "randomise"
+  }
+}

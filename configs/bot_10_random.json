@@ -1,0 +1,18 @@
+{
+  "name": "bot_10_entropy_randomise",
+  "output_table": "extensionDataScheme_bot_10_entropy_randomise",
+  "strategies":{
+    "platformJS": "randomise",
+    "sessionJS": "randomise",
+    "cookiesJS": "randomise",
+    "sessionJS": "randomise",
+    "localJS": "randomise",
+    "adBlock": "randomise",
+    "dntJS": "randomise",
+    "acceptHttp": "randomise",
+    "vendorWebGLJS": "randomise",
+    "encodingHttp": "randomise",
+    "languageFlash": "randomise"
+  }
+}
+

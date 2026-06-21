@@ -1,0 +1,8 @@
+{
+  "name": "canvasBlocker",
+  "output_table": "extensionDataScheme_zeroJS",
+  "strategies":{
+    "canvasJS" : "randomise"
+ }
+}
+

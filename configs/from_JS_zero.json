@@ -1,0 +1,18 @@
+{
+  "name": "from_JS_zero",
+  "output_table": "extensionDataScheme_from_JS_zero",
+  "strategies": {
+    "timezoneJS": "zero",
+    "pluginsJS": "zero",
+    "resolutionJS": "zero",
+    "platformJS": "zero",
+    "cookiesJS": "zero",
+    "dntJS": "zero",
+    "localJS": "zero",
+    "sessionJS": "zero",
+    "adBlock": "zero",
+    "vendorWebGLJS": "zero",
+    "rendererWebGLJS": "zero",
+    "canvasJS": "zero"
+  }
+}

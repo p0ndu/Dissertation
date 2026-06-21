@@ -1,0 +1,7 @@
+{
+  "name": "fonts_randomise",
+  "output_table": "extensionDataScheme_fonts_randomise",
+  "strategies":{
+    "fontsFlash": "randomise"
+  }
+}

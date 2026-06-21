@@ -1,0 +1,10 @@
+{
+  "name": "from_flash_randomise",
+  "output_table": "extensionDataScheme_from_flash_randomise",
+  "strategies": {
+    "fontsFlash": "randomise",
+    "platformFlash": "randomise",
+    "languageFlash": "randomise",
+    "resolutionFlash": "randomise"
+  }
+}

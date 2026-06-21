@@ -1,0 +1,8 @@
+{
+  "name": "display_randomise",
+  "output_table": "extensionDataScheme_display_randomise",
+  "strategies":{
+    "resolutionJS": "randomise",
+    "resolutionFlash": "randomise"
+  }
+}

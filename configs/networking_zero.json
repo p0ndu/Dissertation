@@ -1,0 +1,11 @@
+{
+  "name": "networking_zero",
+  "output_table": "networking_zero",
+  "strategies":{
+    "acceptHttp": "zero",
+    "encodingHttp": "zero",
+    "orderHttp": "zero",
+    "connectionHttp" : "zero" 
+  }
+}
+

@@ -1,0 +1,10 @@
+{
+  "name": "from_flash_standardise",
+  "output_table": "extensionDataScheme_from_flash_standardise",
+  "strategies": {
+    "fontsFlash": "standardise",
+    "platformFlash": "standardise",
+    "languageFlash": "standardise",
+    "resolutionFlash": "standardise"
+  }
+}

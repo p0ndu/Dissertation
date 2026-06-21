@@ -1,0 +1,15 @@
+{
+  "name": "safari_atfp",
+  "output_table": "extensionDataScheme_safari_atfp",
+      "strategies": {
+        "pluginsJS": "zero",
+        "resolutionJS": "standardise",
+        "canvasJS": "randomise",
+        "fontsFlash": "zero",
+        "resolutionFlash": "zero",
+        "languageFlash": "zero",
+        "platformFlash": "zero",
+        "vendorWebGLJS": "standardise",
+        "rendererWebGLJS": "standardise"
+      }
+}

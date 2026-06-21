@@ -1,0 +1,10 @@
+{
+  "name": "browser_features_randomise",
+  "output_table": "extensionDataScheme_browser_features_randomise",
+  "strategies":{
+    "pluginsJS": "randomise",
+    "adBlock": "randomise",
+    "cookiesJS": "randomise",
+    "dntJS": "randomise"
+  }
+}

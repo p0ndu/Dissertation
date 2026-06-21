@@ -1,0 +1,18 @@
+{
+  "name": "from_JS_standardise",
+  "output_table": "extensionDataScheme_from_JS_standardise",
+  "strategies": {
+    "timezoneJS": "standardise",
+    "pluginsJS": "standardise",
+    "resolutionJS": "standardise",
+    "platformJS": "standardise",
+    "cookiesJS": "standardise",
+    "dntJS": "standardise",
+    "localJS": "standardise",
+    "sessionJS": "standardise",
+    "adBlock": "standardise",
+    "vendorWebGLJS": "standardise",
+    "rendererWebGLJS": "standardise",
+    "canvasJS": "standardise"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "brave",
+  "output_table": "extensionDataScheme_brave",
+  "strategies": {
+    "userAgentHttp": "standardise",
+    "acceptHttp": "standardise",
+    "encodingHttp": "standardise",
+    "orderHttp": "standardise",
+    "pluginsJS": "zero",
+    "platformJS": "standardise",
+    "resolutionJS": "standardise",
+    "canvasJS": "randomise",
+    "fontsFlash": "zero",
+    "resolutionFlash": "zero",
+    "languageFlash": "zero",
+    "platformFlash": "zero",
+    "adBlock": "standardise",
+    "vendorWebGLJS": "randomise",
+    "rendererWebGLJS": "randomise"
+  }
+}
+

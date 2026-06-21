@@ -1,0 +1,8 @@
+{
+  "name": "fonts_zero",
+  "output_table": "extensionDataScheme_fonts_zero",
+  "strategies":{
+    "fontsFlash": "zero"
+  }
+}
+

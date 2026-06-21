@@ -1,0 +1,28 @@
+{
+  "name": "standardise_all",
+  "output_table": "extensionDataScheme_standardise_all",
+  "strategies": {
+    "timezoneJS": "standardise",
+    "pluginsJS": "standardise",
+    "resolutionJS": "standardise",
+    "platformJS": "standardise",
+    "cookiesJS": "standardise",
+    "dntJS": "standardise",
+    "localJS": "standardise",
+    "sessionJS": "standardise",
+    "canvasJS": "standardise",
+    "adBlock": "standardise",
+    "vendorWebGLJS": "standardise",
+    "rendererWebGLJS": "standardise",
+    "fontsFlash": "standardise",
+    "platformFlash": "standardise",
+    "languageFlash": "standardise",
+    "resolutionFlash": "standardise",
+    "userAgentHttp": "standardise",
+    "acceptHttp": "standardise",
+    "languageHttp": "standardise",
+    "encodingHttp": "standardise",
+    "orderHttp": "standardise",
+    "connectionHttp": "standardise"
+  }
+}

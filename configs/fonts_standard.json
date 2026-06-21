@@ -1,0 +1,9 @@
+{
+  "name": "fonts_standardise",
+  "output_table": "extensionDataScheme_fonts_standardise",
+  "strategies":{
+    "fontsFlash": "standardise"
+  }
+}
+
+

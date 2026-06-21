@@ -1,0 +1,9 @@
+{
+  "name": "display_zero",
+  "output_table": "extensionDataScheme_display_zero",
+  "strategies":{
+    "resolutionJS": "zero",
+    "resolutionFlash": "zero"
+  }
+}
+

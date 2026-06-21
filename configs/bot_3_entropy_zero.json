@@ -1,0 +1,9 @@
+{
+  "name": "bot_3_entropy_zero",
+  "output_table": "extensionDataScheme_bot_3_entropy_zero",
+  "strategies":{
+    "localJS": "zero",
+    "sessionJS": "zero",
+    "cookiesJS": "zero"
+  }
+}

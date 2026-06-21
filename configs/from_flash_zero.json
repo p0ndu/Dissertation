@@ -1,0 +1,10 @@
+{
+  "name": "from_flash_zero",
+  "output_table": "extensionDataScheme_from_flash_zero",
+  "strategies": {
+    "fontsFlash": "zero",
+    "platformFlash": "zero",
+    "languageFlash": "zero",
+    "resolutionFlash": "zero"
+  }
+}

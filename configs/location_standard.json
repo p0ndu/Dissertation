@@ -1,0 +1,9 @@
+{
+  "name": "location_standardise",
+  "output_table": "extensionDataScheme_location_standardise",
+  "strategies":{
+    "timezoneJS": "standardise",
+    "languageHttp": "standardise",
+    "languageFlash": "standardise"
+  }
+}

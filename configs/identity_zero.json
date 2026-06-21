@@ -1,0 +1,9 @@
+{
+  "name": "identity_zero",
+  "output_table": "extensionDataScheme_identity_zero",
+  "strategies":{
+    "userAgentHttp": "zero",
+    "platformJS": "zero",
+    "platformFlash": "zero"
+  }
+}

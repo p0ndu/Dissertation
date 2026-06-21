@@ -1,0 +1,9 @@
+{
+  "name": "display_standardise",
+  "output_table": "extensionDataScheme_display_standardise",
+  "strategies":{
+    "resolutionJS": "standardise",
+    "resolutionFlash": "standardise"
+  }
+}
+

@@ -1,0 +1,10 @@
+{
+  "name": "networking_standardise",
+  "output_table": "networking_standardise",
+  "strategies":{
+    "acceptHttp": "standardise",
+    "encodingHttp": "standardise",
+    "orderHttp": "standardise",
+    "connectionHttp" : "standardise" 
+  }
+}

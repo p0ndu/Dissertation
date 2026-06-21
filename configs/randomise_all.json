@@ -1,0 +1,28 @@
+{
+  "name": "randomise_all",
+  "output_table": "extensionDataScheme_randomise_all",
+  "strategies": {
+    "timezoneJS": "randomise",
+    "pluginsJS": "randomise",
+    "resolutionJS": "randomise",
+    "platformJS": "randomise",
+    "cookiesJS": "randomise",
+    "dntJS": "randomise",
+    "localJS": "randomise",
+    "sessionJS": "randomise",
+    "canvasJS": "randomise",
+    "adBlock": "randomise",
+    "vendorWebGLJS": "randomise",
+    "rendererWebGLJS": "randomise",
+    "fontsFlash": "randomise",
+    "platformFlash": "randomise",
+    "languageFlash": "randomise",
+    "resolutionFlash": "randomise",
+    "userAgentHttp": "randomise",
+    "acceptHttp": "randomise",
+    "languageHttp": "randomise",
+    "encodingHttp": "randomise",
+    "orderHttp": "randomise",
+    "connectionHttp": "randomise"
+  }
+}

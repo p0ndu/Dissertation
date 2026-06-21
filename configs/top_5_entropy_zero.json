@@ -1,0 +1,12 @@
+{
+  "name": "top_5_entropy_zero",
+  "output_table": "extensionDataScheme_top_5_entropy_zero",
+  "strategies":{
+    "userAgentHttp": "zero",
+    "pluginsJS": "zero",
+    "canvasJS": "zero",
+    "fontsFlash": "zero",
+    "resolutionJS": "zero"
+  }
+}
+

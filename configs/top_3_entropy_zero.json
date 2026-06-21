@@ -1,0 +1,9 @@
+{
+  "name": "top_3_entropy_zero",
+  "output_table": "extensionDataScheme_top_3_entropy_zero",
+  "strategies":{
+    "userAgentHttp": "zero",
+    "pluginsJS": "zero",
+    "canvasJS": "zero"
+  }
+}

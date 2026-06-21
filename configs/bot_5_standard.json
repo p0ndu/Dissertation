@@ -1,0 +1,13 @@
+{
+  "name": "bot_5_entropy_standardise",
+  "output_table": "extensionDataScheme_bot_5_entropy_standardise",
+  "strategies":{
+    "dntJS": "standardise",
+    "sessionJS": "standardise",
+    "cookiesJS": "standardise",
+    "sessionJS": "standardise",
+    "localJS": "standardise"
+  }
+}
+
+

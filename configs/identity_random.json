@@ -1,0 +1,9 @@
+{
+  "name": "identity_randomise",
+  "output_table": "extensionDataScheme_identity_randomise",
+  "strategies":{
+    "userAgentHttp": "randomise",
+    "platformJS": "randomise",
+    "platformFlash": "randomise"
+  }
+}

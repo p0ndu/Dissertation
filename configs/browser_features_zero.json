@@ -1,0 +1,11 @@
+{
+  "name": "browser_features_zero",
+  "output_table": "extensionDataScheme_browser_features_zero",
+  "strategies":{
+    "pluginsJS": "zero",
+    "adBlock": "zero",
+    "cookiesJS": "zero",
+    "dntJS": "zero"
+  }
+}
+

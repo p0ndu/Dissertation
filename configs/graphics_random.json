@@ -1,0 +1,9 @@
+{
+  "name": "grahpics_randomise",
+  "output_table": "extensionDataScheme_grahpics_randomise",
+  "strategies":{
+    "vendorWebGLJS" : "randomise",
+    "rendererWebGLJS" : "randomise",
+    "canvasJS" : "randomise"
+  }
+}

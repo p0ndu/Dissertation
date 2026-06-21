@@ -1,0 +1,28 @@
+{
+  "name": "zero_all",
+  "output_table": "extensionDataScheme_zero_all",
+  "strategies": {
+    "timezoneJS": "zero",
+    "pluginsJS": "zero",
+    "resolutionJS": "zero",
+    "platformJS": "zero",
+    "cookiesJS": "zero",
+    "dntJS": "zero",
+    "localJS": "zero",
+    "sessionJS": "zero",
+    "canvasJS": "zero",
+    "adBlock": "zero",
+    "vendorWebGLJS": "zero",
+    "rendererWebGLJS": "zero",
+    "fontsFlash": "zero",
+    "platformFlash": "zero",
+    "languageFlash": "zero",
+    "resolutionFlash": "zero",
+    "userAgentHttp": "zero",
+    "acceptHttp": "zero",
+    "languageHttp": "zero",
+    "encodingHttp": "zero",
+    "orderHttp": "zero",
+    "connectionHttp": "zero"
+  }
+}

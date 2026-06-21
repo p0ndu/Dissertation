@@ -1,0 +1,12 @@
+{
+  "name": "jsShelter",
+  "output_table": "jsShelter",
+      "strategies": {
+        "pluginsJS": "randomise",
+        "timezoneJS": "randomise",
+        "canvasJS": "randomise",
+        "vendorWebGLJS": "randomise",
+        "rendererWebGLJS": "randomise"
+      }
+}
+

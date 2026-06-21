@@ -1,0 +1,9 @@
+{
+  "name": "storage_standardise",
+  "output_table": "extensionDataScheme_storage_standardise",
+  "strategies":{
+    "localJS": "standardise",
+    "sessionJS": "standardise"
+  }
+}
+

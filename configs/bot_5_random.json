@@ -1,0 +1,13 @@
+{
+  "name": "bot_5_entropy_randomise",
+  "output_table": "extensionDataScheme_bot_5_entropy_randomise",
+  "strategies":{
+    "dntJS": "randomise",
+    "sessionJS": "randomise",
+    "cookiesJS": "randomise",
+    "sessionJS": "randomise",
+    "localJS": "randomise"
+  }
+}
+
+

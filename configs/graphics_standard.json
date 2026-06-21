@@ -1,0 +1,9 @@
+{
+  "name": "grahpics_standardise",
+  "output_table": "extensionDataScheme_grahpics_standardise",
+  "strategies":{
+    "vendorWebGLJS" : "standardise",
+    "rendererWebGLJS" : "standardise",
+    "canvasJS" : "standardise"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "grahpics_zero",
+  "output_table": "extensionDataScheme_grahpics_zero",
+  "strategies":{
+    "vendorWebGLJS" : "zero",
+    "rendererWebGLJS" : "zero",
+    "canvasJS" : "zero"
+  }
+}
